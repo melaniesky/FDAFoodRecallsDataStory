@@ -1,0 +1,178 @@
+/* 	If you choose to create a mixed (vertical/horizontal) layout for your final project,
+	you will need the two "CSS grid" selectors below. In your HTML document, wrap whatever
+	content you want to follow the grid in a <div> with the class "wrapper." Then in the
+	selectors below, specify what settings you want for "grid-template-columns," "gap,"
+	and "max-width." You can also apply other properties to both the "wrapper" and
+	"@media" selectors that are needed for your design.  */
+
+.wrapper {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;  /*  <= Edit this setting per your design.  */
+	gap: 20px;  /*  <= Edit this setting per your design.  */
+}
+
+@media (max-width: 700px) {  
+	.wrapper {
+		grid-template-columns: 1fr;
+	}
+}
+
+/*  Input the rest of your CSS below.  */
+
+/* ---------- Color palette ----------
+   Ebony (background): #45503B
+   Platinum (main text): #E5EBEA
+   Grey (accent/captions): #747572
+------------------------------------ */
+
+html {
+	background-color: #45503B;
+}
+
+body {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px 60px 20px;
+	background-color: #45503B;
+	color: #E5EBEA;
+	font-family: "Domine", serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-style: normal;
+	font-size: 18px;
+	line-height: 30px;
+}
+
+/* ---------- Featured photo ---------- */
+
+.featured-photo {
+	margin: 40px 20 20 20;
+	padding: 0;
+	height: auto; 
+}
+
+.featured-photo img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+figcaption {
+	margin: 10px 0 0 0;
+	padding: 0;
+	color: #B8BFBD;
+	font-size: 14px;
+	line-height: 20px;
+}
+
+/* ---------- Hed, dek, byline ---------- */
+
+.story-header {
+	max-width: 800px;
+	margin: 40px auto 40px auto;
+	padding: 0;
+}
+
+.hed {
+	margin: 0 0 20px 0;
+	padding: 0;
+	font-size: 48px;
+	line-height: 56px;
+	font-weight: 700;
+}
+
+.dek {
+	margin: 0 0 20px 0;
+	padding: 0;
+	font-size: 22px;
+	line-height: 32px;
+	font-weight: 400;
+}
+
+.byline {
+	margin: 0;
+	padding: 0;
+	font-size: 14px;
+	line-height: 20px;
+	color: #B8BFBD;
+}
+
+.byline .author {
+	color: #E5EBEA;
+	font-weight: 700;
+}
+
+/* ---------- Article text ---------- */
+
+.article-text {
+	max-width: 720px;
+	margin: 0 auto;
+	padding: 0;
+}
+
+.article-text p {
+	margin: 0 0 24px 0;
+	padding: 0;
+}
+
+/* ---------- Data visualizations (Datawrapper iframes) ---------- */
+
+.dataviz {
+	margin: 40px 0;
+	padding: 0;
+}
+
+.dataviz iframe {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	border: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.dataviz-placeholder {
+	padding: 50px 20px;
+margin: 0 0 40px 0;
+	border: 2px solid #B8BFBD;
+	color: #B8BFBD;
+	background-color: #E5EBEA; 
+	font-size: 16px;
+	line-height: 24px;
+	text-align: center;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 700px) {
+	body {
+		font-size: 16px;
+		line-height: 26px;
+	}
+
+	.hed {
+		font-size: 34px;
+		line-height: 42px;
+	}
+
+	.dek {
+		font-size: 19px;
+		line-height: 28px;
+	}
+}
+
+a {
+	color: #E5EBEA;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+a:hover,
+a:focus {
+	color: #C2C8C6;
+	text-decoration-thickness: 2px;
+}
+
+a:visited {
+	color: #E5EBEA;
+}
